@@ -1,0 +1,5 @@
+Fire and safety engineering assists in protecting lives by eliminating and managing fire risks. Students learn about fire behavior, system design, and safety standards. 
+
+Om Sterling Global University Hisar runs one of the best fire and [safety engineering programs](https://www.osgu.ac.in/programs/b-tech-in-fire-safety) in India and it is unique in that it offers theory combined with practical skills and knowledge. The faculty have considerable experience and you will be required to a full variety of labs to learn how to improve the safe design of buildings and how to effectively respond during an emergency. If you want a job that positively impacts lives then this is the profession for you. 
+
+[OSGU](https://www.osgu.ac.in/)Hisar graduates move onto positions within many types of organizations, including industries, airports, or large corporations. It is a profession where the knowledge you gain can help save people's lives
